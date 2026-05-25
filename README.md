@@ -128,21 +128,25 @@ System prompt structure:
 
 ### Prerequisites
 - Python 3.10+
-- Anthropic API key ([console.anthropic.com](https://console.anthropic.com))
+- Groq API key ([console.groq.com](https://console.groq.com/keys))
 
 ### 1. Clone & Install
 
+For deployment / lightweight local setup (uses `fastembed` ONNX):
 ```bash
-git clone <your-repo-url>
-cd rag-assistant
 pip install -r requirements.txt
+```
+
+For full local setup (uses `sentence-transformers` PyTorch):
+```bash
+pip install -r requirements-dev.txt
 ```
 
 ### 2. Configure Environment
 
 ```bash
 cp .env.example .env
-# Edit .env and set your ANTHROPIC_API_KEY
+# Edit .env and set your GROQ_API_KEY
 ```
 
 ### 3. Run the Server
