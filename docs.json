@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by navigating to Settings > Security > Reset Password. You will receive a password reset link via your registered email address. The link expires after 24 hours. If you don't receive the email, check your spam folder or contact support."
+  },
+  {
+    "title": "Account Deletion",
+    "content": "Users can permanently delete their account from Account Settings > Danger Zone > Delete Account. This action is irreversible and will remove all your data, posts, and history. You must confirm deletion by typing your username. A 30-day grace period applies before data is permanently erased."
+  },
+  {
+    "title": "Two-Factor Authentication",
+    "content": "Two-factor authentication (2FA) adds an extra layer of security. Enable it from Settings > Security > Two-Factor Authentication. Supported methods include authenticator apps (Google Authenticator, Authy) and SMS verification. Backup codes are provided upon setup and should be stored safely."
+  },
+  {
+    "title": "Billing and Subscription",
+    "content": "Manage your subscription from Account > Billing. You can upgrade, downgrade, or cancel your plan at any time. Billing occurs on the 1st of each month. Accepted payment methods include Visa, Mastercard, and PayPal. Invoices are sent to your registered email and available under Billing History."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Refunds are available within 14 days of purchase for annual plans. Monthly plans are non-refundable after the billing cycle starts. To request a refund, go to Account > Billing > Request Refund or contact support at billing@company.com. Processing takes 5-7 business days."
+  },
+  {
+    "title": "Data Export",
+    "content": "Export all your data from Settings > Privacy > Export Data. You can download your posts, messages, account information, and activity history as a ZIP file. The export is prepared within 48 hours and a download link is sent to your email. Data exports are available once every 30 days."
+  },
+  {
+    "title": "Changing Email Address",
+    "content": "To change your registered email address, go to Settings > Account > Email Address. Enter your new email and current password to confirm. A verification link is sent to the new email. Your old email remains active until the new one is verified. This change takes effect immediately after verification."
+  },
+  {
+    "title": "Privacy Settings",
+    "content": "Control your privacy from Settings > Privacy. Options include profile visibility (public, private, friends only), who can send you messages, and whether your activity status is visible. You can also manage data sharing preferences, including opting out of personalized recommendations and analytics."
+  },
+  {
+    "title": "Notifications",
+    "content": "Customize notification preferences in Settings > Notifications. Toggle email, push, and SMS notifications individually for each event type: messages, mentions, system alerts, and promotional emails. You can set quiet hours to pause notifications during specific times of day."
+  },
+  {
+    "title": "Contacting Support",
+    "content": "Reach our support team via the Help Center at support.company.com, by email at help@company.com, or through the in-app chat widget. Support is available Monday to Friday, 9 AM to 6 PM IST. Premium users have access to 24/7 priority support with faster response times."
+  }
+]

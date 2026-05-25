@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+numpy
+scikit-learn
+sentence-transformers
+httpx
+pydantic
