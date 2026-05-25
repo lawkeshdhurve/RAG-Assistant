@@ -6,7 +6,6 @@ Returns Top-K most relevant chunks above a similarity threshold.
 
 import logging
 import numpy as np
-from sklearn.metrics.pairwise import cosine_similarity
 from app.vectorstore.store import get_all_chunks
 
 logger = logging.getLogger(__name__)
@@ -39,11 +38,11 @@ def search(query_embedding: list[float], top_k: int = TOP_K) -> list[dict]:
         return []
 
     # Convert to numpy arrays
-    query_vec = np.array(query_embedding).reshape(1, -1)
+    query_vec = np.array(query_embedding)
     doc_vecs = np.array([c["embedding"] for c in chunks])
 
-    # Compute cosine similarity between query and all document vectors
-    scores = cosine_similarity(query_vec, doc_vecs)[0]  # shape: (n_chunks,)
+    # Cosine similarity via dot product (vectors are already normalized)
+    scores = doc_vecs @ query_vec  # shape: (n_chunks,)
 
     # Pair each chunk with its score and sort descending
     ranked = sorted(
